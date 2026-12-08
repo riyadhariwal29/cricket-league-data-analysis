@@ -1,0 +1,281 @@
+match_id,season,match_date,city,venue,team1,team2,toss_winner,toss_decision,first_batting_team,winner,win_type,win_margin,first_innings_runs,first_innings_wickets,second_innings_runs,second_innings_wickets,player_of_match,result
+1,2021,2021-03-24,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Kolkata Knights,Bengaluru Blasters,Field,Kolkata Knights,Kolkata Knights,Runs,5.0,145,3,140,4,Kiara Menon,Normal
+2,2021,2021-03-29,Mohali,PCA Stadium,Punjab Panthers,Rajasthan Royals,Punjab Panthers,Bat,Punjab Panthers,Rajasthan Royals,Wickets,1.0,190,8,197,9,Shaurya Das,Normal
+3,2021,2021-03-29,Chennai,Chepauk Stadium,Chennai Kings,Kolkata Knights,Kolkata Knights,Field,Chennai Kings,Kolkata Knights,Wickets,7.0,158,3,161,3,Shaurya Das,Normal
+4,2021,2021-03-21,Chennai,Chepauk Stadium,Chennai Kings,Hyderabad Hawks,Chennai Kings,Field,Hyderabad Hawks,Chennai Kings,Wickets,3.0,188,9,216,7,Aarav Mehta,Normal
+5,2021,2021-03-18,Kolkata,Eden Gardens,Kolkata Knights,Mumbai Mariners,Kolkata Knights,Bat,Kolkata Knights,Kolkata Knights,Runs,3.0,143,3,140,4,Myra Verma,Normal
+6,2021,2021-03-21,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Chennai Kings,Delhi Dynamos,Field,Chennai Kings,Delhi Dynamos,Wickets,6.0,189,7,194,4,Ishaan Rao,Normal
+7,2021,2021-04-11,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Bengaluru Blasters,Delhi Dynamos,Field,Bengaluru Blasters,Delhi Dynamos,Wickets,7.0,185,8,195,3,Aditya Singh,Normal
+8,2021,2021-03-21,Kolkata,Eden Gardens,Kolkata Knights,Punjab Panthers,Kolkata Knights,Bat,Kolkata Knights,Kolkata Knights,Runs,58.0,172,6,114,5,Kabir Shah,Normal
+9,2021,2021-03-27,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Punjab Panthers,Punjab Panthers,Field,Hyderabad Hawks,Punjab Panthers,Wickets,1.0,164,9,174,10,Kiara Menon,Normal
+10,2021,2021-04-02,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Dynamos,Rajasthan Royals,Field,Delhi Dynamos,Delhi Dynamos,Runs,17.0,194,3,177,9,Rohan Iyer,Normal
+11,2021,2021-04-08,Mohali,PCA Stadium,Punjab Panthers,Delhi Dynamos,Punjab Panthers,Field,Delhi Dynamos,Punjab Panthers,Wickets,5.0,161,8,196,5,Kabir Shah,Normal
+12,2021,2021-03-11,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Mumbai Mariners,Mumbai Mariners,Bat,Mumbai Mariners,Delhi Dynamos,Wickets,2.0,206,6,226,8,Kabir Shah,Normal
+13,2021,2021-04-27,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Rajasthan Royals,Rajasthan Royals,Field,Hyderabad Hawks,Rajasthan Royals,Wickets,5.0,164,6,168,5,Ishaan Rao,Normal
+14,2021,2021-04-02,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Chennai Kings,Hyderabad Hawks,Bat,Hyderabad Hawks,Chennai Kings,Wickets,7.0,221,9,240,3,Rohan Iyer,Normal
+15,2021,2021-04-23,Kolkata,Eden Gardens,Kolkata Knights,Bengaluru Blasters,Kolkata Knights,Bat,Kolkata Knights,Bengaluru Blasters,Wickets,5.0,164,9,185,5,Aarav Mehta,Normal
+16,2021,2021-03-20,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Bengaluru Blasters,Rajasthan Royals,Bat,Rajasthan Royals,Bengaluru Blasters,Wickets,1.0,162,7,200,10,Anaya Joshi,Normal
+17,2021,2021-04-18,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Hyderabad Hawks,Bengaluru Blasters,Bat,Bengaluru Blasters,Hyderabad Hawks,Wickets,4.0,150,4,163,6,Aditya Singh,Normal
+18,2021,2021-04-01,Chennai,Chepauk Stadium,Chennai Kings,Rajasthan Royals,Chennai Kings,Bat,Chennai Kings,Chennai Kings,Runs,16.0,170,10,154,3,Ishaan Rao,Normal
+19,2021,2021-04-01,Kolkata,Eden Gardens,Kolkata Knights,Hyderabad Hawks,Kolkata Knights,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,1.0,178,3,177,8,,Normal
+20,2021,2021-03-01,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Hyderabad Hawks,Delhi Dynamos,Field,Hyderabad Hawks,Delhi Dynamos,Wickets,5.0,200,9,240,5,Vivaan Patel,Normal
+21,2021,2021-04-22,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Punjab Panthers,Punjab Panthers,Bat,Punjab Panthers,Delhi Dynamos,Wickets,7.0,215,10,240,3,Anaya Joshi,Normal
+22,2021,2021-03-11,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Panthers,Rajasthan Royals,Field,Punjab Panthers,Punjab Panthers,Runs,4.0,164,5,160,10,Aarav Mehta,Normal
+23,2021,2021-03-12,Kolkata,Eden Gardens,Kolkata Knights,Rajasthan Royals,Kolkata Knights,Field,Rajasthan Royals,Rajasthan Royals,Runs,29.0,124,5,95,6,,Normal
+24,2021,2021-03-31,Mumbai,Wankhede Stadium,Mumbai Mariners,Delhi Dynamos,Mumbai Mariners,Field,Delhi Dynamos,Delhi Dynamos,Runs,15.0,174,8,159,3,Aditya Singh,Normal
+25,2021,2021-03-07,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Delhi Dynamos,Delhi Dynamos,Bat,Delhi Dynamos,Bengaluru Blasters,Wickets,8.0,157,6,164,2,Kiara Menon,Normal
+26,2021,2021-04-08,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Chennai Kings,Chennai Kings,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,20.0,219,6,199,5,Aditya Singh,No Result
+27,2021,2021-04-06,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Punjab Panthers,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,36.0,156,5,120,9,Anaya Joshi,Normal
+28,2021,2021-04-01,Mohali,PCA Stadium,Punjab Panthers,Chennai Kings,Chennai Kings,Bat,Chennai Kings,Chennai Kings,Runs,41.0,152,7,111,4,Aditya Singh,Normal
+29,2021,2021-03-09,Kolkata,Eden Gardens,Kolkata Knights,Delhi Dynamos,Kolkata Knights,Field,Delhi Dynamos,Delhi Dynamos,Runs,26.0,218,10,192,2,Reyansh Kapoor,Normal
+30,2021,2021-03-28,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Mariners,Rajasthan Royals,Bat,Rajasthan Royals,Rajasthan Royals,Runs,2.0,192,5,190,7,Ishaan Rao,No Result
+31,2021,2021-03-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Hyderabad Hawks,Rajasthan Royals,Bat,Rajasthan Royals,Hyderabad Hawks,Wickets,8.0,179,9,208,2,Kiara Menon,Normal
+32,2021,2021-04-08,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Kings,Chennai Kings,Field,Rajasthan Royals,Chennai Kings,Wickets,6.0,156,7,158,4,Vivaan Patel,Normal
+33,2021,2021-03-06,Chennai,Chepauk Stadium,Chennai Kings,Delhi Dynamos,Delhi Dynamos,Bat,Delhi Dynamos,Chennai Kings,Wickets,1.0,147,3,161,9,Shaurya Das,Normal
+34,2021,2021-04-14,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Mumbai Mariners,Mumbai Mariners,Field,Bengaluru Blasters,Mumbai Mariners,Wickets,3.0,162,10,167,7,Anaya Joshi,Normal
+35,2021,2021-03-16,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Rajasthan Royals,Bengaluru Blasters,Field,Rajasthan Royals,Bengaluru Blasters,Wickets,,209,9,210,6,Vivaan Patel,Normal
+36,2021,2021-03-27,Mumbai,Wankhede Stadium,Mumbai Mariners,Punjab Panthers,Mumbai Mariners,Bat,Mumbai Mariners,Mumbai Mariners,Runs,5.0,215,6,210,8,Arjun Nair,Normal
+37,2021,2021-04-02,Mohali,PCA Stadium,Punjab Panthers,Kolkata Knights,Punjab Panthers,Bat,Punjab Panthers,Kolkata Knights,Wickets,1.0,205,8,240,10,Aditya Singh,Normal
+38,2021,2021-03-03,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Kolkata Knights,Hyderabad Hawks,Field,Kolkata Knights,Kolkata Knights,Runs,,166,8,151,3,Anaya Joshi,Normal
+39,2021,2021-03-06,Mumbai,Wankhede Stadium,Mumbai Mariners,Kolkata Knights,Mumbai Mariners,Field,Kolkata Knights,Mumbai Mariners,Wickets,3.0,175,10,226,7,Rohan Iyer,Normal
+40,2021,2021-04-25,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Rajasthan Royals,Rajasthan Royals,Field,Delhi Dynamos,Rajasthan Royals,Wickets,1.0,161,4,197,10,Kiara Menon,Normal
+41,2021,2021-04-04,Mohali,PCA Stadium,Punjab Panthers,Mumbai Mariners,Mumbai Mariners,Field,Punjab Panthers,Mumbai Mariners,Wickets,3.0,157,7,172,7,Aarav Mehta,Normal
+42,2021,2021-04-20,Chennai,Chepauk Stadium,Chennai Kings,Punjab Panthers,Punjab Panthers,Field,Chennai Kings,Chennai Kings,Runs,22.0,183,7,161,3,Saanvi Reddy,Normal
+43,2021,2021-03-21,Kolkata,Eden Gardens,Kolkata Knights,Chennai Kings,Kolkata Knights,Bat,Kolkata Knights,Chennai Kings,Wickets,5.0,182,8,191,5,Anaya Joshi,Normal
+44,2021,2021-03-06,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Bengaluru Blasters,Bengaluru Blasters,Bat,Bengaluru Blasters,Bengaluru Blasters,Runs,6.0,153,9,147,10,Ishaan Rao,Normal
+45,2021,2021-03-29,Mumbai,Wankhede Stadium,Mumbai Mariners,Chennai Kings,Chennai Kings,Bat,Chennai Kings,Chennai Kings,Runs,8.0,209,4,201,6,Rohan Iyer,Normal
+46,2021,2021-03-08,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knights,Kolkata Knights,Field,Rajasthan Royals,Kolkata Knights,Wickets,1.0,194,10,240,9,Rohan Iyer,Normal
+47,2021,2021-03-28,Mumbai,Wankhede Stadium,Mumbai Mariners,Hyderabad Hawks,Mumbai Mariners,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,52.0,176,3,124,6,Saanvi Reddy,Normal
+48,2021,2021-04-11,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Delhi Dynamos,Hyderabad Hawks,Field,Delhi Dynamos,Delhi Dynamos,Runs,73.0,180,5,107,2,Myra Verma,Normal
+49,2021,2021-03-15,Chennai,Chepauk Stadium,Chennai Kings,Bengaluru Blasters,Chennai Kings,Bat,Chennai Kings,Bengaluru Blasters,Wickets,8.0,177,7,192,2,Vivaan Patel,Normal
+50,2021,2021-03-10,Mohali,PCA Stadium,Punjab Panthers,Hyderabad Hawks,Hyderabad Hawks,Bat,Hyderabad Hawks,Punjab Panthers,Wickets,8.0,164,9,165,2,Aarav Mehta,Normal
+51,2021,2021-04-25,Mumbai,Wankhede Stadium,Mumbai Mariners,Bengaluru Blasters,Mumbai Mariners,Field,Bengaluru Blasters,Mumbai Mariners,Wickets,1.0,138,5,144,9,Saanvi Reddy,Normal
+52,2021,2021-03-27,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Kolkata Knights,Kolkata Knights,Field,Delhi Dynamos,Kolkata Knights,Wickets,8.0,172,8,194,2,Kiara Menon,Normal
+53,2021,2021-03-04,Mohali,PCA Stadium,Punjab Panthers,Bengaluru Blasters,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,5.0,165,3,160,8,Dev Malhotra,Normal
+54,2021,2021-03-23,Chennai,Chepauk Stadium,Chennai Kings,Mumbai Mariners,Chennai Kings,Field,Mumbai Mariners,Chennai Kings,Wickets,2.0,130,3,131,8,Ishaan Rao,Normal
+55,2021,2021-03-19,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Mumbai Mariners,Mumbai Mariners,Field,Hyderabad Hawks,Mumbai Mariners,Wickets,3.0,169,9,203,7,Dev Malhotra,Normal
+56,2021,2021-04-24,Mumbai,Wankhede Stadium,Mumbai Mariners,Rajasthan Royals,Rajasthan Royals,Field,Mumbai Mariners,Rajasthan Royals,Wickets,,200,8,202,8,Reyansh Kapoor,Normal
+57,2022,2022-04-13,Kolkata,Eden Gardens,Kolkata Knights,Hyderabad Hawks,Kolkata Knights,Field,Hyderabad Hawks,Kolkata Knights,Wickets,4.0,182,3,187,6,Ishaan Rao,Normal
+58,2022,2022-04-06,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Rajasthan Royals,Bengaluru Blasters,Bat,Bengaluru Blasters,Rajasthan Royals,Wickets,1.0,126,8,166,9,Vivaan Patel,Normal
+59,2022,2022-03-09,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Delhi Dynamos,Delhi Dynamos,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,6.0,232,5,226,8,Shaurya Das,Normal
+60,2022,2022-03-10,Mohali,PCA Stadium,Punjab Panthers,Mumbai Mariners,Mumbai Mariners,Field,Punjab Panthers,Mumbai Mariners,Wickets,7.0,171,8,190,3,Shaurya Das,Normal
+61,2022,2022-04-20,Mohali,PCA Stadium,Punjab Panthers,Rajasthan Royals,Rajasthan Royals,Field,Punjab Panthers,Rajasthan Royals,Wickets,4.0,152,10,167,6,Aditya Singh,Normal
+62,2022,2022-04-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Mariners,Rajasthan Royals,Field,Mumbai Mariners,Mumbai Mariners,Runs,27.0,180,6,153,6,Vivaan Patel,Normal
+63,2022,2022-03-17,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Rajasthan Royals,Rajasthan Royals,Bat,Rajasthan Royals,Rajasthan Royals,Runs,36.0,161,4,125,2,Kabir Shah,Normal
+64,2022,2022-03-22,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Delhi Dynamos,Hyderabad Hawks,Field,Delhi Dynamos,Hyderabad Hawks,Wickets,2.0,169,6,171,8,Anaya Joshi,Normal
+65,2022,2022-03-26,Kolkata,Eden Gardens,Kolkata Knights,Delhi Dynamos,Delhi Dynamos,Field,Kolkata Knights,Delhi Dynamos,Wickets,5.0,187,5,236,5,Dev Malhotra,Normal
+66,2022,2022-03-24,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Chennai Kings,Chennai Kings,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,28.0,144,7,116,6,Aarav Mehta,Normal
+67,2022,2022-04-11,Kolkata,Eden Gardens,Kolkata Knights,Chennai Kings,Chennai Kings,Bat,Chennai Kings,Kolkata Knights,Wickets,3.0,195,8,202,7,Myra Verma,Normal
+68,2022,2022-04-28,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Chennai Kings,Delhi Dynamos,Field,Chennai Kings,Chennai Kings,Runs,10.0,172,6,162,4,Shaurya Das,Normal
+69,2022,2022-03-28,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Bengaluru Blasters,Bengaluru Blasters,Field,Rajasthan Royals,Rajasthan Royals,Runs,62.0,182,6,120,7,Anaya Joshi,Normal
+70,2022,2022-04-29,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Bengaluru Blasters,Bengaluru Blasters,Field,Delhi Dynamos,Bengaluru Blasters,Wickets,4.0,145,8,183,6,Kabir Shah,Normal
+71,2022,2022-04-27,Mohali,PCA Stadium,Punjab Panthers,Delhi Dynamos,Delhi Dynamos,Field,Punjab Panthers,Punjab Panthers,Runs,53.0,163,8,110,6,Anaya Joshi,Normal
+72,2022,2022-04-03,Chennai,Chepauk Stadium,Chennai Kings,Hyderabad Hawks,Chennai Kings,Field,Hyderabad Hawks,Chennai Kings,Wickets,5.0,131,4,150,5,Vivaan Patel,Normal
+73,2022,2022-04-25,Chennai,Chepauk Stadium,Chennai Kings,Bengaluru Blasters,Chennai Kings,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,14.0,184,10,170,5,Kabir Shah,Normal
+74,2022,2022-03-15,Chennai,Chepauk Stadium,Chennai Kings,Rajasthan Royals,Rajasthan Royals,Field,Chennai Kings,Rajasthan Royals,Wickets,2.0,154,8,170,8,,Normal
+75,2022,2022-04-11,Mohali,PCA Stadium,Punjab Panthers,Chennai Kings,Punjab Panthers,Bat,Punjab Panthers,Chennai Kings,Wickets,2.0,180,9,181,8,Reyansh Kapoor,Normal
+76,2022,2022-04-05,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Dynamos,Delhi Dynamos,Bat,Delhi Dynamos,Rajasthan Royals,Wickets,5.0,116,7,145,5,Shaurya Das,Normal
+77,2022,2022-03-26,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Kings,Rajasthan Royals,Field,Chennai Kings,Rajasthan Royals,Wickets,4.0,147,5,167,6,Anaya Joshi,Normal
+78,2022,2022-03-24,Kolkata,Eden Gardens,Kolkata Knights,Bengaluru Blasters,Bengaluru Blasters,Bat,Bengaluru Blasters,Bengaluru Blasters,Runs,29.0,165,7,136,3,Aarav Mehta,Normal
+79,2022,2022-03-19,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Mumbai Mariners,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,4.0,214,6,210,6,Aarav Mehta,Normal
+80,2022,2022-03-18,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Hyderabad Hawks,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,21.0,166,10,145,10,Saanvi Reddy,Normal
+81,2022,2022-04-07,Mumbai,Wankhede Stadium,Mumbai Mariners,Punjab Panthers,Mumbai Mariners,Bat,Mumbai Mariners,Mumbai Mariners,Runs,65.0,185,4,120,3,Rohan Iyer,Normal
+82,2022,2022-04-17,Chennai,Chepauk Stadium,Chennai Kings,Delhi Dynamos,Delhi Dynamos,Bat,Delhi Dynamos,Chennai Kings,Wickets,7.0,194,4,238,3,,Normal
+83,2022,2022-03-11,Mohali,PCA Stadium,Punjab Panthers,Hyderabad Hawks,Hyderabad Hawks,Field,Punjab Panthers,Punjab Panthers,Runs,18.0,204,6,186,6,Ishaan Rao,Normal
+84,2022,2022-04-27,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Panthers,Punjab Panthers,Field,Rajasthan Royals,Punjab Panthers,Wickets,4.0,163,9,180,6,Saanvi Reddy,Normal
+85,2022,2022-03-03,Mumbai,Wankhede Stadium,Mumbai Mariners,Bengaluru Blasters,Mumbai Mariners,Bat,Mumbai Mariners,Mumbai Mariners,Runs,19.0,150,3,131,9,Arjun Nair,Normal
+86,2022,2022-03-24,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Punjab Panthers,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,2.0,199,10,197,8,Aditya Singh,Normal
+87,2022,2022-03-02,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Rajasthan Royals,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,5.0,149,3,144,4,Aditya Singh,Normal
+88,2022,2022-03-29,Chennai,Chepauk Stadium,Chennai Kings,Mumbai Mariners,Chennai Kings,Field,Mumbai Mariners,Mumbai Mariners,Runs,34.0,149,7,115,4,Myra Verma,Normal
+89,2022,2022-03-12,Mohali,PCA Stadium,Punjab Panthers,Bengaluru Blasters,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,42.0,192,4,150,9,Shaurya Das,Normal
+90,2022,2022-03-07,Chennai,Chepauk Stadium,Chennai Kings,Kolkata Knights,Chennai Kings,Bat,Chennai Kings,Kolkata Knights,Wickets,8.0,180,3,209,2,Ishaan Rao,Normal
+91,2022,2022-04-01,Kolkata,Eden Gardens,Kolkata Knights,Mumbai Mariners,Kolkata Knights,Field,Mumbai Mariners,Mumbai Mariners,Runs,26.0,149,4,123,4,Kiara Menon,Normal
+92,2022,2022-04-06,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Mumbai Mariners,Mumbai Mariners,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,27.0,152,5,125,4,Saanvi Reddy,Normal
+93,2022,2022-03-31,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Bengaluru Blasters,Hyderabad Hawks,Field,Bengaluru Blasters,Hyderabad Hawks,Wickets,6.0,194,5,213,4,Vivaan Patel,Normal
+94,2022,2022-04-13,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Hyderabad Hawks,Bengaluru Blasters,Bat,Bengaluru Blasters,Bengaluru Blasters,Runs,11.0,182,8,171,5,Shaurya Das,Normal
+95,2022,2022-04-10,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Punjab Panthers,Bengaluru Blasters,Bat,Bengaluru Blasters,Punjab Panthers,Wickets,2.0,180,8,200,8,Ishaan Rao,Normal
+96,2022,2022-04-05,Mohali,PCA Stadium,Punjab Panthers,Kolkata Knights,Kolkata Knights,Field,Punjab Panthers,Kolkata Knights,Wickets,8.0,142,5,180,2,Rohan Iyer,Normal
+97,2022,2022-03-27,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Chennai Kings,Chennai Kings,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,20.0,169,10,149,8,Aarav Mehta,Normal
+98,2022,2022-04-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knights,Kolkata Knights,Field,Rajasthan Royals,Kolkata Knights,Wickets,8.0,131,4,169,2,Kiara Menon,Normal
+99,2022,2022-03-17,Mumbai,Wankhede Stadium,Mumbai Mariners,Chennai Kings,Chennai Kings,Field,Mumbai Mariners,Chennai Kings,Wickets,2.0,182,7,216,8,Dev Malhotra,Normal
+100,2022,2022-03-25,Kolkata,Eden Gardens,Kolkata Knights,Rajasthan Royals,Rajasthan Royals,Bat,Rajasthan Royals,Rajasthan Royals,Runs,4.0,179,10,175,2,Reyansh Kapoor,Normal
+101,2022,2022-04-10,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Punjab Panthers,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,21.0,179,10,158,4,Ishaan Rao,Normal
+102,2022,2022-03-23,Mumbai,Wankhede Stadium,Mumbai Mariners,Kolkata Knights,Mumbai Mariners,Field,Kolkata Knights,Kolkata Knights,Runs,28.0,146,5,118,6,Shaurya Das,Normal
+103,2022,2022-04-11,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Kolkata Knights,Bengaluru Blasters,Field,Kolkata Knights,Kolkata Knights,Runs,2.0,183,8,181,9,Myra Verma,Normal
+104,2022,2022-03-23,Mumbai,Wankhede Stadium,Mumbai Mariners,Rajasthan Royals,Rajasthan Royals,Bat,Rajasthan Royals,Mumbai Mariners,Wickets,2.0,208,6,240,8,Saanvi Reddy,Normal
+105,2022,2022-03-01,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Mumbai Mariners,Mumbai Mariners,Bat,Mumbai Mariners,Bengaluru Blasters,Wickets,5.0,182,10,240,5,Reyansh Kapoor,Normal
+106,2022,2022-03-10,Mumbai,Wankhede Stadium,Mumbai Mariners,Hyderabad Hawks,Hyderabad Hawks,Field,Mumbai Mariners,Hyderabad Hawks,Wickets,5.0,195,5,199,5,Arjun Nair,Normal
+107,2022,2022-03-21,Mumbai,Wankhede Stadium,Mumbai Mariners,Delhi Dynamos,Mumbai Mariners,Field,Delhi Dynamos,Delhi Dynamos,Runs,23.0,150,5,127,7,Myra Verma,Normal
+108,2022,2022-03-29,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Hyderabad Hawks,Rajasthan Royals,Bat,Rajasthan Royals,Hyderabad Hawks,Wickets,4.0,164,3,169,6,Aarav Mehta,Normal
+109,2022,2022-03-19,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Kolkata Knights,Delhi Dynamos,Field,Kolkata Knights,Kolkata Knights,Runs,6.0,126,8,120,4,Anaya Joshi,Normal
+110,2022,2022-03-19,Chennai,Chepauk Stadium,Chennai Kings,Punjab Panthers,Punjab Panthers,Field,Chennai Kings,Chennai Kings,Runs,11.0,147,5,136,10,Saanvi Reddy,Normal
+111,2022,2022-03-28,Kolkata,Eden Gardens,Kolkata Knights,Punjab Panthers,Kolkata Knights,Field,Punjab Panthers,Punjab Panthers,Runs,18.0,154,3,136,2,Vivaan Patel,Normal
+112,2022,2022-04-15,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Kolkata Knights,Hyderabad Hawks,Field,Kolkata Knights,Kolkata Knights,Runs,15.0,153,8,138,4,Kabir Shah,Normal
+113,2023,2023-03-09,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Chennai Kings,Chennai Kings,Field,Bengaluru Blasters,Chennai Kings,Wickets,1.0,180,7,182,9,Saanvi Reddy,Normal
+114,2023,2023-03-21,Chennai,Chepauk Stadium,Chennai Kings,Delhi Dynamos,Delhi Dynamos,Field,Chennai Kings,Chennai Kings,Runs,34.0,184,9,150,10,Saanvi Reddy,Normal
+115,2023,2023-03-18,Mohali,PCA Stadium,Punjab Panthers,Chennai Kings,Chennai Kings,Field,Punjab Panthers,Chennai Kings,Wickets,4.0,183,7,210,6,Aditya Singh,No Result
+116,2023,2023-03-10,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Bengaluru Blasters,Bengaluru Blasters,Field,Rajasthan Royals,Bengaluru Blasters,Wickets,8.0,167,10,181,2,Aditya Singh,Normal
+117,2023,2023-04-09,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Rajasthan Royals,Bengaluru Blasters,Field,Rajasthan Royals,Bengaluru Blasters,Wickets,6.0,150,6,158,4,Shaurya Das,Normal
+118,2023,2023-03-03,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Punjab Panthers,Punjab Panthers,Field,Bengaluru Blasters,Punjab Panthers,Wickets,7.0,137,7,156,3,Rohan Iyer,Normal
+119,2023,2023-03-22,Chennai,Chepauk Stadium,Chennai Kings,Hyderabad Hawks,Chennai Kings,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,16.0,188,10,172,3,Arjun Nair,Normal
+120,2023,2023-04-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Kings,Chennai Kings,Field,Rajasthan Royals,Chennai Kings,Wickets,3.0,171,10,185,7,Anaya Joshi,Normal
+121,2023,2023-03-20,Mohali,PCA Stadium,Punjab Panthers,Bengaluru Blasters,Punjab Panthers,Bat,Punjab Panthers,Bengaluru Blasters,Wickets,1.0,164,8,173,9,Kabir Shah,Normal
+122,2023,2023-04-21,Mohali,PCA Stadium,Punjab Panthers,Delhi Dynamos,Delhi Dynamos,Field,Punjab Panthers,Delhi Dynamos,Wickets,6.0,183,10,193,4,Saanvi Reddy,Normal
+123,2023,2023-04-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Mariners,Mumbai Mariners,Bat,Mumbai Mariners,Rajasthan Royals,Wickets,6.0,167,8,175,4,Shaurya Das,Normal
+124,2023,2023-04-07,Chennai,Chepauk Stadium,Chennai Kings,Kolkata Knights,Kolkata Knights,Field,Chennai Kings,Chennai Kings,Runs,28.0,123,9,95,10,Arjun Nair,Normal
+125,2023,2023-04-27,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Rajasthan Royals,Rajasthan Royals,Bat,Rajasthan Royals,Rajasthan Royals,Runs,5.0,161,10,156,8,Myra Verma,Normal
+126,2023,2023-04-07,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Dynamos,Delhi Dynamos,Field,Rajasthan Royals,Delhi Dynamos,Wickets,6.0,190,5,219,4,Aditya Singh,Normal
+127,2023,2023-04-29,Mohali,PCA Stadium,Punjab Panthers,Rajasthan Royals,Rajasthan Royals,Field,Punjab Panthers,Punjab Panthers,Runs,5.0,187,4,182,2,Anaya Joshi,Normal
+128,2023,2023-03-16,Chennai,Chepauk Stadium,Chennai Kings,Rajasthan Royals,Rajasthan Royals,Field,Chennai Kings,Rajasthan Royals,Wickets,6.0,140,8,151,4,Arjun Nair,Normal
+129,2023,2023-03-03,Mumbai,Wankhede Stadium,Mumbai Mariners,Kolkata Knights,Mumbai Mariners,Bat,Mumbai Mariners,Kolkata Knights,Wickets,5.0,163,6,165,5,Aarav Mehta,Normal
+130,2023,2023-04-29,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Delhi Dynamos,Bengaluru Blasters,Field,Delhi Dynamos,Delhi Dynamos,Runs,22.0,172,8,150,8,Aditya Singh,Normal
+131,2023,2023-04-26,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Rajasthan Royals,Rajasthan Royals,Bat,Rajasthan Royals,Hyderabad Hawks,Wickets,3.0,235,4,240,7,Aarav Mehta,Normal
+132,2023,2023-03-11,Mohali,PCA Stadium,Punjab Panthers,Hyderabad Hawks,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,55.0,176,4,121,7,Rohan Iyer,Normal
+133,2023,2023-03-02,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Kolkata Knights,Kolkata Knights,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,12.0,193,7,181,2,Saanvi Reddy,Normal
+134,2023,2023-03-04,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Chennai Kings,Chennai Kings,Field,Hyderabad Hawks,Chennai Kings,Wickets,6.0,197,5,227,4,Ishaan Rao,Normal
+135,2023,2023-03-15,Mohali,PCA Stadium,Punjab Panthers,Kolkata Knights,Kolkata Knights,Field,Punjab Panthers,Kolkata Knights,Wickets,5.0,141,5,157,5,Arjun Nair,Normal
+136,2023,2023-03-10,Chennai,Chepauk Stadium,Chennai Kings,Punjab Panthers,Punjab Panthers,Field,Chennai Kings,Punjab Panthers,Wickets,7.0,168,5,194,3,Arjun Nair,Normal
+137,2023,2023-03-21,Chennai,Chepauk Stadium,Chennai Kings,Mumbai Mariners,Chennai Kings,Bat,Chennai Kings,Chennai Kings,Runs,17.0,174,3,157,2,Aarav Mehta,Normal
+138,2023,2023-04-19,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Panthers,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,20.0,168,3,148,9,Aditya Singh,Normal
+139,2023,2023-04-12,,Arun Jaitley Stadium,Delhi Dynamos,Hyderabad Hawks,Delhi Dynamos,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,2.0,175,6,173,6,Anaya Joshi,Normal
+140,2023,2023-03-11,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Hyderabad Hawks,Rajasthan Royals,Bat,Rajasthan Royals,Hyderabad Hawks,Wickets,2.0,160,8,180,8,Arjun Nair,Normal
+141,2023,2023-04-25,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Bengaluru Blasters,Hyderabad Hawks,Bat,Hyderabad Hawks,Hyderabad Hawks,Runs,9.0,197,9,188,3,Aditya Singh,Normal
+142,2023,2023-03-18,Mumbai,Wankhede Stadium,Mumbai Mariners,Bengaluru Blasters,Mumbai Mariners,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,20.0,115,6,95,3,Saanvi Reddy,Normal
+143,2023,2023-04-25,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Kolkata Knights,Delhi Dynamos,Field,Kolkata Knights,Delhi Dynamos,Wickets,4.0,232,7,240,6,Aarav Mehta,Normal
+144,2023,2023-03-24,Kolkata,Eden Gardens,Kolkata Knights,Bengaluru Blasters,Bengaluru Blasters,Bat,Bengaluru Blasters,Bengaluru Blasters,Runs,41.0,150,5,109,8,Ishaan Rao,Normal
+145,2023,2023-03-01,Kolkata,Eden Gardens,Kolkata Knights,Chennai Kings,Kolkata Knights,Bat,Kolkata Knights,Chennai Kings,Wickets,5.0,194,7,195,5,Aarav Mehta,Normal
+146,2023,2023-04-26,Mumbai,Wankhede Stadium,Mumbai Mariners,Chennai Kings,Mumbai Mariners,Field,Chennai Kings,Mumbai Mariners,Wickets,1.0,188,9,233,10,Kiara Menon,Normal
+147,2023,2023-03-25,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Kolkata Knights,Hyderabad Hawks,Field,Kolkata Knights,Hyderabad Hawks,Wickets,1.0,144,4,162,10,Kabir Shah,Normal
+148,2023,2023-03-04,Mumbai,Wankhede Stadium,Mumbai Mariners,Hyderabad Hawks,Mumbai Mariners,Bat,Mumbai Mariners,Mumbai Mariners,Runs,26.0,171,8,145,9,Vivaan Patel,Normal
+149,2023,2023-04-15,Kolkata,Eden Gardens,Kolkata Knights,Mumbai Mariners,Kolkata Knights,Field,Mumbai Mariners,Mumbai Mariners,Runs,19.0,162,5,143,8,Kabir Shah,Normal
+150,2023,2023-04-01,Kolkata,Eden Gardens,Kolkata Knights,Hyderabad Hawks,Kolkata Knights,Field,Hyderabad Hawks,Kolkata Knights,Wickets,1.0,145,4,172,9,Shaurya Das,Normal
+151,2023,2023-04-25,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knights,Rajasthan Royals,Bat,Rajasthan Royals,Kolkata Knights,Wickets,1.0,191,3,194,10,Kiara Menon,Normal
+152,2023,2023-03-20,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Chennai Kings,Delhi Dynamos,Field,Chennai Kings,Chennai Kings,Runs,12.0,176,9,164,5,Shaurya Das,Normal
+153,2023,2023-04-18,Kolkata,Eden Gardens,Kolkata Knights,Delhi Dynamos,Delhi Dynamos,Field,Kolkata Knights,Delhi Dynamos,Wickets,5.0,149,3,162,5,Aditya Singh,Normal
+154,2023,2023-03-28,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Mumbai Mariners,Mumbai Mariners,Field,Bengaluru Blasters,Mumbai Mariners,Wickets,6.0,169,9,216,4,Reyansh Kapoor,Normal
+155,2023,2023-03-31,Kolkata,Eden Gardens,Kolkata Knights,Rajasthan Royals,Kolkata Knights,Bat,Kolkata Knights,Rajasthan Royals,Wickets,6.0,192,7,229,4,Ishaan Rao,Normal
+156,2023,2023-04-25,Mumbai,Wankhede Stadium,Mumbai Mariners,Delhi Dynamos,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,21.0,163,9,142,8,Saanvi Reddy,Normal
+157,2023,2023-04-28,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Bengaluru Blasters,Delhi Dynamos,Bat,Delhi Dynamos,Bengaluru Blasters,Wickets,1.0,208,8,210,10,Rohan Iyer,Normal
+158,2023,2023-03-30,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Delhi Dynamos,Hyderabad Hawks,Field,Delhi Dynamos,Delhi Dynamos,Runs,30.0,182,3,152,2,Vivaan Patel,Normal
+159,2023,2023-03-04,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Mumbai Mariners,Hyderabad Hawks,Field,Mumbai Mariners,Hyderabad Hawks,Wickets,1.0,142,3,185,9,Dev Malhotra,Normal
+160,2023,2023-04-21,Chennai,Chepauk Stadium,Chennai Kings,Bengaluru Blasters,Chennai Kings,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,22.0,122,4,100,6,Kiara Menon,Normal
+161,2023,2023-04-08,Kolkata,Eden Gardens,Kolkata Knights,Punjab Panthers,Punjab Panthers,Field,Kolkata Knights,Punjab Panthers,Wickets,6.0,123,7,148,4,Dev Malhotra,Normal
+162,2023,2023-04-20,Mumbai,Wankhede Stadium,Mumbai Mariners,Rajasthan Royals,Rajasthan Royals,Bat,Rajasthan Royals,Mumbai Mariners,Wickets,5.0,112,4,113,5,Vivaan Patel,Normal
+163,2023,2023-04-04,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Punjab Panthers,Punjab Panthers,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,28.0,169,5,141,5,Shaurya Das,Normal
+164,2023,2023-03-13,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Punjab Panthers,Delhi Dynamos,Bat,Delhi Dynamos,Punjab Panthers,Wickets,8.0,136,4,156,2,Saanvi Reddy,Normal
+165,2023,2023-03-25,Mohali,PCA Stadium,Punjab Panthers,Mumbai Mariners,Mumbai Mariners,Bat,Mumbai Mariners,Punjab Panthers,Wickets,6.0,148,4,167,4,Kiara Menon,Normal
+166,2023,2023-03-03,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Mumbai Mariners,Mumbai Mariners,Field,Delhi Dynamos,Delhi Dynamos,Runs,3.0,235,10,232,7,Reyansh Kapoor,Normal
+167,2023,2023-03-24,Mumbai,Wankhede Stadium,Mumbai Mariners,Punjab Panthers,Mumbai Mariners,Field,Punjab Panthers,Mumbai Mariners,Wickets,4.0,181,10,190,6,Myra Verma,Normal
+168,2023,2023-04-24,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Hyderabad Hawks,Bengaluru Blasters,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,2.0,182,3,180,9,Aarav Mehta,Normal
+169,2024,2024-04-02,Chennai,Chepauk Stadium,Chennai Kings,Bengaluru Blasters,Chennai Kings,Bat,Chennai Kings,Bengaluru Blasters,Wickets,7.0,162,4,178,3,Vivaan Patel,Normal
+170,2024,2024-03-07,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Bengaluru Blasters,Bengaluru Blasters,Field,Rajasthan Royals,Bengaluru Blasters,Wickets,7.0,227,4,231,3,Arjun Nair,Normal
+171,2024,2024-03-11,Mumbai,Wankhede Stadium,Mumbai Mariners,Delhi Dynamos,Mumbai Mariners,Field,Delhi Dynamos,Delhi Dynamos,Runs,8.0,197,9,189,5,Reyansh Kapoor,Normal
+172,2024,2024-04-12,Chennai,Chepauk Stadium,Chennai Kings,Mumbai Mariners,Chennai Kings,Field,Mumbai Mariners,Chennai Kings,Wickets,1.0,193,8,221,10,Ishaan Rao,Normal
+173,2024,2024-04-29,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Panthers,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,11.0,134,7,123,6,Vivaan Patel,Normal
+174,2024,2024-04-06,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Kolkata Knights,Kolkata Knights,Bat,Kolkata Knights,Bengaluru Blasters,Wickets,2.0,182,6,192,8,Rohan Iyer,Normal
+175,2024,2024-04-08,Mumbai,Wankhede Stadium,Mumbai Mariners,Chennai Kings,Mumbai Mariners,Field,Chennai Kings,Mumbai Mariners,Wickets,4.0,166,5,172,6,Anaya Joshi,Normal
+176,2024,2024-04-16,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Kolkata Knights,Kolkata Knights,Field,Delhi Dynamos,Kolkata Knights,Wickets,5.0,229,6,240,5,Shaurya Das,Normal
+177,2024,2024-03-28,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Punjab Panthers,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,28.0,185,8,157,9,Aditya Singh,Normal
+178,2024,2024-04-13,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Mumbai Mariners,Mumbai Mariners,Bat,Mumbai Mariners,Mumbai Mariners,Runs,50.0,201,8,151,4,Myra Verma,Normal
+179,2024,2024-04-22,Mohali,PCA Stadium,Punjab Panthers,Chennai Kings,Punjab Panthers,Field,Chennai Kings,Punjab Panthers,Wickets,7.0,164,5,183,3,Ishaan Rao,Normal
+180,2024,2024-03-15,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Chennai Kings,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,14.0,195,8,181,5,Vivaan Patel,Normal
+181,2024,2024-04-14,Mumbai,Wankhede Stadium,Mumbai Mariners,Bengaluru Blasters,Mumbai Mariners,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,10.0,148,4,138,2,Rohan Iyer,Normal
+182,2024,2024-03-21,Mohali,PCA Stadium,Punjab Panthers,Hyderabad Hawks,Punjab Panthers,Field,Hyderabad Hawks,Punjab Panthers,Wickets,6.0,159,6,186,4,Aditya Singh,Normal
+183,2024,2024-03-19,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Bengaluru Blasters,Hyderabad Hawks,Field,Bengaluru Blasters,Hyderabad Hawks,Wickets,6.0,221,4,234,4,Shaurya Das,Normal
+184,2024,2024-04-07,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Kolkata Knights,Kolkata Knights,Field,Hyderabad Hawks,Kolkata Knights,Wickets,8.0,156,4,168,2,Myra Verma,Normal
+185,2024,2024-03-01,Chennai,Chepauk Stadium,Chennai Kings,Delhi Dynamos,Delhi Dynamos,Field,Chennai Kings,Delhi Dynamos,Wickets,1.0,169,7,211,9,Shaurya Das,Normal
+186,2024,2024-04-12,Mohali,PCA Stadium,Punjab Panthers,Kolkata Knights,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,11.0,181,6,170,10,Kabir Shah,Normal
+187,2024,2024-03-25,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Delhi Dynamos,Hyderabad Hawks,Field,Delhi Dynamos,Hyderabad Hawks,Wickets,1.0,151,8,165,9,Kabir Shah,Normal
+188,2024,2024-03-14,Chennai,Chepauk Stadium,Chennai Kings,Kolkata Knights,Kolkata Knights,Field,Chennai Kings,Kolkata Knights,Wickets,7.0,131,7,132,3,Ishaan Rao,Normal
+189,2024,2024-03-11,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Kings,Rajasthan Royals,Field,Chennai Kings,Chennai Kings,Runs,26.0,165,3,139,9,Anaya Joshi,Normal
+190,2024,2024-04-27,Mohali,PCA Stadium,Punjab Panthers,Rajasthan Royals,Rajasthan Royals,Field,Punjab Panthers,Punjab Panthers,Runs,38.0,177,5,139,5,Vivaan Patel,Normal
+191,2024,2024-04-16,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Hyderabad Hawks,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,5.0,191,10,186,5,Rohan Iyer,Normal
+192,2024,2024-03-13,Chennai,Chepauk Stadium,Chennai Kings,Punjab Panthers,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,34.0,174,9,140,9,Aarav Mehta,Normal
+193,2024,2024-03-12,Kolkata,Eden Gardens,Kolkata Knights,Rajasthan Royals,Kolkata Knights,Field,Rajasthan Royals,Rajasthan Royals,Runs,62.0,157,4,95,5,Vivaan Patel,Normal
+194,2024,2024-03-10,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Chennai Kings,Chennai Kings,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,19.0,140,6,121,3,Saanvi Reddy,Normal
+195,2024,2024-03-29,Mohali,PCA Stadium,Punjab Panthers,Delhi Dynamos,Punjab Panthers,Field,Delhi Dynamos,Punjab Panthers,Wickets,2.0,211,10,235,8,Reyansh Kapoor,Normal
+196,2024,2024-04-08,Kolkata,Eden Gardens,Kolkata Knights,Mumbai Mariners,Kolkata Knights,Field,Mumbai Mariners,Mumbai Mariners,Runs,2.0,186,4,184,6,Kiara Menon,Normal
+197,2024,2024-04-20,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Bengaluru Blasters,Delhi Dynamos,Bat,Delhi Dynamos,Bengaluru Blasters,Wickets,1.0,175,3,240,10,Reyansh Kapoor,Normal
+198,2024,2024-04-06,Mumbai,Wankhede Stadium,Mumbai Mariners,Rajasthan Royals,Mumbai Mariners,Bat,Mumbai Mariners,Rajasthan Royals,Wickets,5.0,175,3,212,5,Myra Verma,Normal
+199,2024,2024-04-15,Mumbai,Wankhede Stadium,Mumbai Mariners,Hyderabad Hawks,Hyderabad Hawks,Bat,Hyderabad Hawks,Hyderabad Hawks,Runs,37.0,183,9,146,9,Dev Malhotra,Normal
+200,2024,2024-04-29,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Punjab Panthers,Hyderabad Hawks,Field,Punjab Panthers,Hyderabad Hawks,Wickets,7.0,131,9,145,3,Dev Malhotra,Normal
+201,2024,2024-03-31,Mumbai,Wankhede Stadium,Mumbai Mariners,Punjab Panthers,Punjab Panthers,Field,Mumbai Mariners,Mumbai Mariners,Runs,22.0,162,6,140,3,Shaurya Das,Normal
+202,2024,2024-03-16,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Rajasthan Royals,Rajasthan Royals,Field,Hyderabad Hawks,Rajasthan Royals,Wickets,6.0,161,6,191,4,Shaurya Das,Normal
+203,2024,2024-03-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Mariners,Mumbai Mariners,Field,Rajasthan Royals,Mumbai Mariners,Wickets,2.0,131,3,185,8,Reyansh Kapoor,Normal
+204,2024,2024-03-31,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Mumbai Mariners,Mumbai Mariners,Field,Delhi Dynamos,Mumbai Mariners,Wickets,8.0,157,6,160,2,Vivaan Patel,Normal
+205,2024,2024-04-06,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Chennai Kings,Chennai Kings,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,39.0,177,9,138,4,Vivaan Patel,Normal
+206,2024,2024-03-29,Mohali,PCA Stadium,Punjab Panthers,Mumbai Mariners,Mumbai Mariners,Bat,Mumbai Mariners,Mumbai Mariners,Runs,28.0,137,9,109,7,Aditya Singh,Normal
+207,2024,2024-04-14,Chennai,Chepauk Stadium,Chennai Kings,Rajasthan Royals,Chennai Kings,Field,Rajasthan Royals,Chennai Kings,Wickets,5.0,179,9,180,5,,Normal
+208,2024,2024-04-17,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Mumbai Mariners,Mumbai Mariners,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,10.0,178,9,168,5,Anaya Joshi,Normal
+209,2024,2024-04-01,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knights,Rajasthan Royals,Bat,Rajasthan Royals,Rajasthan Royals,Runs,50.0,146,6,96,8,Myra Verma,Normal
+210,2024,2024-04-28,Mohali,PCA Stadium,Punjab Panthers,Bengaluru Blasters,Punjab Panthers,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,16.0,198,6,182,2,Arjun Nair,Normal
+211,2024,2024-03-13,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Punjab Panthers,Punjab Panthers,Field,Bengaluru Blasters,Punjab Panthers,Wickets,1.0,177,8,182,10,Arjun Nair,Normal
+212,2024,2024-04-14,Kolkata,Eden Gardens,Kolkata Knights,Delhi Dynamos,Kolkata Knights,Bat,Kolkata Knights,Delhi Dynamos,Wickets,4.0,220,3,239,6,Kiara Menon,Normal
+213,2024,2024-03-27,Mumbai,Wankhede Stadium,Mumbai Mariners,Kolkata Knights,Kolkata Knights,Field,Mumbai Mariners,Mumbai Mariners,Runs,35.0,171,5,136,7,Reyansh Kapoor,Normal
+214,2024,2024-04-17,Kolkata,Eden Gardens,Kolkata Knights,Punjab Panthers,Kolkata Knights,Bat,Kolkata Knights,Kolkata Knights,Runs,7.0,154,6,147,8,Vivaan Patel,Normal
+215,2024,2024-03-13,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Rajasthan Royals,Rajasthan Royals,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,7.0,155,10,148,2,Anaya Joshi,Normal
+216,2024,2024-03-27,Chennai,Chepauk Stadium,Chennai Kings,Hyderabad Hawks,Hyderabad Hawks,Bat,Hyderabad Hawks,Chennai Kings,Wickets,6.0,160,10,190,4,Rohan Iyer,Normal
+217,2024,2024-03-27,Kolkata,Eden Gardens,Kolkata Knights,Bengaluru Blasters,Bengaluru Blasters,Bat,Bengaluru Blasters,Bengaluru Blasters,Runs,33.0,145,7,112,8,Anaya Joshi,Normal
+218,2024,2024-04-27,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Hyderabad Hawks,Bengaluru Blasters,Bat,Bengaluru Blasters,Hyderabad Hawks,Wickets,8.0,151,3,183,2,Anaya Joshi,Normal
+219,2024,2024-04-14,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Delhi Dynamos,Bengaluru Blasters,Field,Delhi Dynamos,Delhi Dynamos,Runs,22.0,181,10,159,6,Saanvi Reddy,Normal
+220,2024,2024-03-31,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Hyderabad Hawks,Rajasthan Royals,Field,Hyderabad Hawks,Rajasthan Royals,Wickets,1.0,150,7,186,10,Saanvi Reddy,Normal
+221,2024,2024-04-14,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Dynamos,Rajasthan Royals,Bat,Rajasthan Royals,Rajasthan Royals,Runs,3.0,134,7,131,2,Dev Malhotra,Normal
+222,2024,2024-03-24,Kolkata,Eden Gardens,Kolkata Knights,Chennai Kings,Kolkata Knights,Bat,Kolkata Knights,Kolkata Knights,Runs,8.0,160,7,152,3,Arjun Nair,Normal
+223,2024,2024-04-20,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Rajasthan Royals,Rajasthan Royals,Field,Delhi Dynamos,Rajasthan Royals,Wickets,1.0,127,4,128,10,Aditya Singh,Normal
+224,2024,2024-03-01,Kolkata,Eden Gardens,Kolkata Knights,Hyderabad Hawks,Hyderabad Hawks,Bat,Hyderabad Hawks,Hyderabad Hawks,Runs,8.0,173,4,165,8,Saanvi Reddy,Normal
+225,2025,2025-03-27,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Kings,Chennai Kings,Bat,Chennai Kings,Chennai Kings,Runs,7.0,199,3,192,3,Shaurya Das,Normal
+226,2025,2025-04-10,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Kolkata Knights,Hyderabad Hawks,Field,Kolkata Knights,Hyderabad Hawks,Wickets,5.0,177,9,188,5,Dev Malhotra,Normal
+227,2025,2025-03-19,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Mumbai Mariners,Bengaluru Blasters,Field,Mumbai Mariners,Mumbai Mariners,Runs,57.0,159,4,102,7,Dev Malhotra,Normal
+228,2025,2025-03-20,Kolkata,Eden Gardens,Kolkata Knights,Punjab Panthers,Punjab Panthers,Bat,Punjab Panthers,Kolkata Knights,Wickets,5.0,191,5,202,5,Aarav Mehta,Normal
+229,2025,2025-03-29,Mohali,PCA Stadium,Punjab Panthers,Delhi Dynamos,Punjab Panthers,Field,Delhi Dynamos,Punjab Panthers,Wickets,1.0,178,7,208,9,Myra Verma,Normal
+230,2025,2025-03-09,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Delhi Dynamos,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,14.0,160,4,146,2,Ishaan Rao,Normal
+231,2025,2025-03-01,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Hyderabad Hawks,Hyderabad Hawks,Bat,Hyderabad Hawks,Hyderabad Hawks,Runs,17.0,188,7,171,2,Dev Malhotra,Normal
+232,2025,2025-03-04,Mohali,PCA Stadium,Punjab Panthers,Chennai Kings,Chennai Kings,Field,Punjab Panthers,Chennai Kings,Wickets,8.0,155,10,174,2,Kiara Menon,Normal
+233,2025,2025-04-13,Chennai,Chepauk Stadium,Chennai Kings,Punjab Panthers,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,47.0,198,7,151,3,Shaurya Das,Normal
+234,2025,2025-04-28,,Rajiv Gandhi Stadium,Hyderabad Hawks,Punjab Panthers,Punjab Panthers,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,32.0,145,6,113,2,Reyansh Kapoor,Normal
+235,2025,2025-03-23,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Bengaluru Blasters,Rajasthan Royals,Field,Bengaluru Blasters,Rajasthan Royals,Wickets,2.0,153,7,168,8,Shaurya Das,Normal
+236,2025,2025-04-02,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Kolkata Knights,Kolkata Knights,Field,Delhi Dynamos,Delhi Dynamos,Runs,26.0,143,4,117,7,Saanvi Reddy,Normal
+237,2025,2025-03-18,Chennai,Chepauk Stadium,Chennai Kings,Rajasthan Royals,Chennai Kings,Field,Rajasthan Royals,Chennai Kings,Wickets,8.0,152,5,183,2,Kabir Shah,Normal
+238,2025,2025-03-12,Mohali,PCA Stadium,Punjab Panthers,Hyderabad Hawks,Punjab Panthers,Field,Hyderabad Hawks,Hyderabad Hawks,Runs,13.0,149,9,136,4,Shaurya Das,Normal
+239,2025,2025-03-18,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Dynamos,Rajasthan Royals,Field,Delhi Dynamos,Delhi Dynamos,Runs,1.0,167,5,166,3,Dev Malhotra,Normal
+240,2025,2025-03-19,Chennai,Chepauk Stadium,Chennai Kings,Mumbai Mariners,Chennai Kings,Bat,Chennai Kings,Chennai Kings,Runs,3.0,168,6,165,8,Rohan Iyer,Normal
+241,2025,2025-04-18,Mohali,PCA Stadium,Punjab Panthers,Mumbai Mariners,Punjab Panthers,Bat,Punjab Panthers,Mumbai Mariners,Wickets,6.0,179,6,190,4,Anaya Joshi,Normal
+242,2025,2025-04-14,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Delhi Dynamos,Delhi Dynamos,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,14.0,167,7,153,9,Reyansh Kapoor,Normal
+243,2025,2025-04-17,Mumbai,Wankhede Stadium,Mumbai Mariners,Kolkata Knights,Mumbai Mariners,Field,Kolkata Knights,Mumbai Mariners,Wickets,3.0,179,10,188,7,Anaya Joshi,Normal
+244,2025,2025-04-17,Kolkata,Eden Gardens,Kolkata Knights,Chennai Kings,Kolkata Knights,Field,Chennai Kings,Chennai Kings,Runs,1.0,163,10,162,6,Ishaan Rao,Normal
+245,2025,2025-04-28,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Mumbai Mariners,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,19.0,147,3,128,9,Ishaan Rao,Normal
+246,2025,2025-04-02,Mohali,PCA Stadium,Punjab Panthers,Rajasthan Royals,Punjab Panthers,Bat,Punjab Panthers,Rajasthan Royals,Wickets,8.0,212,4,213,2,Kabir Shah,Normal
+247,2025,2025-03-27,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Bengaluru Blasters,Hyderabad Hawks,Field,Bengaluru Blasters,Bengaluru Blasters,Runs,31.0,155,10,124,4,Ishaan Rao,Normal
+248,2025,2025-03-12,Mumbai,Wankhede Stadium,Mumbai Mariners,Bengaluru Blasters,Mumbai Mariners,Bat,Mumbai Mariners,Bengaluru Blasters,Wickets,2.0,162,9,170,8,Arjun Nair,Normal
+249,2025,2025-03-22,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Chennai Kings,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,9.0,162,6,153,3,Dev Malhotra,Normal
+250,2025,2025-03-03,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Chennai Kings,Bengaluru Blasters,Field,Chennai Kings,Chennai Kings,Runs,1.0,140,8,139,4,Ishaan Rao,Normal
+251,2025,2025-04-18,Kolkata,Eden Gardens,Kolkata Knights,Rajasthan Royals,Rajasthan Royals,Bat,Rajasthan Royals,Kolkata Knights,Wickets,7.0,144,7,194,3,Arjun Nair,Normal
+252,2025,2025-03-07,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Kolkata Knights,Bengaluru Blasters,Field,Kolkata Knights,Bengaluru Blasters,Wickets,4.0,147,7,163,6,Ishaan Rao,Normal
+253,2025,2025-03-03,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Rajasthan Royals,Rajasthan Royals,Bat,Rajasthan Royals,Hyderabad Hawks,Wickets,8.0,197,5,200,2,Vivaan Patel,Normal
+254,2025,2025-04-28,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Rajasthan Royals,Rajasthan Royals,Bat,Rajasthan Royals,Rajasthan Royals,Runs,21.0,175,4,154,5,Reyansh Kapoor,Normal
+255,2025,2025-04-25,Mumbai,Wankhede Stadium,Mumbai Mariners,Rajasthan Royals,Mumbai Mariners,Bat,Mumbai Mariners,Rajasthan Royals,Wickets,7.0,183,4,207,3,Arjun Nair,Normal
+256,2025,2025-03-11,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Chennai Kings,Chennai Kings,Bat,Chennai Kings,Hyderabad Hawks,Wickets,4.0,185,7,201,6,Myra Verma,Normal
+257,2025,2025-04-16,Mumbai,Wankhede Stadium,Mumbai Mariners,Hyderabad Hawks,Mumbai Mariners,Field,Hyderabad Hawks,Mumbai Mariners,Wickets,1.0,194,3,200,10,Aditya Singh,Normal
+258,2025,2025-03-21,Chennai,Chepauk Stadium,Chennai Kings,Bengaluru Blasters,Chennai Kings,Bat,Chennai Kings,Bengaluru Blasters,Wickets,4.0,167,8,190,6,Kiara Menon,Normal
+259,2025,2025-03-26,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knights,Rajasthan Royals,Bat,Rajasthan Royals,Kolkata Knights,Wickets,4.0,185,8,198,6,Kiara Menon,Normal
+260,2025,2025-03-29,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Hyderabad Hawks,Delhi Dynamos,Field,Hyderabad Hawks,Delhi Dynamos,Wickets,8.0,192,5,201,2,Reyansh Kapoor,Normal
+261,2025,2025-03-16,Mohali,PCA Stadium,Punjab Panthers,Kolkata Knights,Punjab Panthers,Bat,Punjab Panthers,Kolkata Knights,Wickets,3.0,226,7,240,7,Saanvi Reddy,Normal
+262,2025,2025-03-14,Mumbai,Wankhede Stadium,Mumbai Mariners,Punjab Panthers,Mumbai Mariners,Field,Punjab Panthers,Mumbai Mariners,Wickets,3.0,154,9,155,7,Ishaan Rao,Normal
+263,2025,2025-03-04,Mumbai,Wankhede Stadium,Mumbai Mariners,Delhi Dynamos,Delhi Dynamos,Bat,Delhi Dynamos,Delhi Dynamos,Runs,10.0,166,10,156,3,Vivaan Patel,Normal
+264,2025,2025-03-24,Chennai,Chepauk Stadium,Chennai Kings,Hyderabad Hawks,Chennai Kings,Bat,Chennai Kings,Hyderabad Hawks,Wickets,5.0,177,9,192,5,Kabir Shah,Normal
+265,2025,2025-03-10,Kolkata,Eden Gardens,Kolkata Knights,Bengaluru Blasters,Bengaluru Blasters,Bat,Bengaluru Blasters,Bengaluru Blasters,Runs,7.0,181,3,174,7,Aditya Singh,Normal
+266,2025,2025-04-23,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Hyderabad Hawks,Hyderabad Hawks,Field,Rajasthan Royals,Hyderabad Hawks,Wickets,1.0,205,10,227,10,Kabir Shah,Normal
+267,2025,2025-03-12,Hyderabad,Rajiv Gandhi Stadium,Hyderabad Hawks,Mumbai Mariners,Hyderabad Hawks,Field,Mumbai Mariners,Mumbai Mariners,Runs,23.0,159,5,136,5,Arjun Nair,Normal
+268,2025,2025-04-05,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Panthers,Punjab Panthers,Field,Rajasthan Royals,Punjab Panthers,Wickets,8.0,186,5,187,2,Arjun Nair,Normal
+269,2025,2025-03-23,Kolkata,Eden Gardens,Kolkata Knights,Hyderabad Hawks,Hyderabad Hawks,Field,Kolkata Knights,Kolkata Knights,Runs,13.0,132,6,119,9,Saanvi Reddy,Normal
+270,2025,2025-04-11,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Punjab Panthers,Delhi Dynamos,Bat,Delhi Dynamos,Punjab Panthers,Wickets,7.0,150,5,154,3,Ishaan Rao,Normal
+271,2025,2025-04-05,Mohali,PCA Stadium,Punjab Panthers,Bengaluru Blasters,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,1.0,154,8,153,6,Arjun Nair,Normal
+272,2025,2025-04-02,Mumbai,Wankhede Stadium,Mumbai Mariners,Chennai Kings,Mumbai Mariners,Field,Chennai Kings,Chennai Kings,Runs,1.0,184,7,183,10,Shaurya Das,Normal
+273,2025,2025-04-13,Kolkata,Eden Gardens,Kolkata Knights,Mumbai Mariners,Mumbai Mariners,Bat,Mumbai Mariners,Mumbai Mariners,Runs,2.0,153,3,151,3,Kabir Shah,Normal
+274,2025,2025-03-06,Kolkata,Eden Gardens,Kolkata Knights,Delhi Dynamos,Delhi Dynamos,Field,Kolkata Knights,Kolkata Knights,Runs,37.0,176,8,139,2,Aarav Mehta,Normal
+275,2025,2025-04-12,Chennai,Chepauk Stadium,Chennai Kings,Kolkata Knights,Kolkata Knights,Field,Chennai Kings,Chennai Kings,Runs,45.0,180,6,135,5,Shaurya Das,Normal
+276,2025,2025-03-10,Chennai,Chepauk Stadium,Chennai Kings,Delhi Dynamos,Delhi Dynamos,Field,Chennai Kings,Chennai Kings,Runs,21.0,171,3,150,3,Saanvi Reddy,Normal
+277,2025,2025-03-01,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Punjab Panthers,Punjab Panthers,Bat,Punjab Panthers,Punjab Panthers,Runs,41.0,185,8,144,2,Myra Verma,Normal
+278,2025,2025-04-17,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Mariners,Mumbai Mariners,Field,Rajasthan Royals,Rajasthan Royals,Runs,13.0,190,10,177,2,Arjun Nair,Normal
+279,2025,2025-03-11,Delhi,Arun Jaitley Stadium,Delhi Dynamos,Bengaluru Blasters,Bengaluru Blasters,Field,Delhi Dynamos,Delhi Dynamos,Runs,9.0,187,7,178,10,Aarav Mehta,Normal
+280,2025,2025-04-27,Bengaluru,Chinnaswamy Stadium,Bengaluru Blasters,Rajasthan Royals,Bengaluru Blasters,Bat,Bengaluru Blasters,Bengaluru Blasters,Runs,38.0,168,5,130,9,Aarav Mehta,Normal
